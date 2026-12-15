@@ -1,0 +1,21 @@
+import PiEQuarticMinimum
+import PiEQuarticBernsteinMinimum
+import PiEPositiveKernelClassification
+import PiEFixedDegreeKernel
+import PiEKernelMassScale
+import PiEKernelDenominatorReduction
+import PiEPositiveKernelForty
+
+#print axioms PiEPositiveKernelClassification.matching_iff
+#print axioms PiEPositiveKernelClassification.polynomial_integral
+#print axioms PiEQuarticMinimum.primitive_minimum
+#print axioms PiEQuarticMinimum.of_polynomial
+#print axioms PiEQuarticBernsteinMinimum.minimum
+#print axioms PiEFixedDegreeKernel.bounded_grid
+#print axioms PiEFixedDegreeKernel.fixed_degree_gap
+#print axioms PiEKernelMassScale.scaled_mass
+#print axioms PiEKernelCostCriterion.comparison
+#print axioms PiEKernelDenominatorReduction.denominator_bounds
+#print axioms PiEKernelDenominatorReduction.first_ten_attain_upper
+#print axioms PiEKernelCostCriterion.first_ten_large
+#print axioms PiEPositiveKernelForty.primitive_bounds

@@ -1,0 +1,41 @@
+
+Lean reproduction
+-----------------
+Use the Lean toolchain manager elan and Git. In the lean directory run
+
+  lake update
+  lake exe cache get
+  lake build
+  lake env lean Results.lean
+
+Mathlib and Lean are pinned to v4.29.1. The initial build needs network
+access and disk space for Mathlib. There are 23 project source modules plus
+Results.lean. No project-specific compiled files are required in the archive.
+The local review check imported the original project's compiled modules
+using Lean 4.29.1. All 23 sources were compared byte for byte with the
+project files. A fresh download and rebuild in a clean environment is pending.
+The 13 reports in Results.lean listed only propext, Classical.choice and
+Quot.sound. The degree-40 and ten-index checks can take extra time.
+
+Guide to the statements
+-----------------------
+Theorem 1    PiEPositiveKernelClassification.matching_iff
+             PiEPositiveKernelClassification.polynomial_integral
+             PiEPositiveKernelCone.small_matching
+Theorem 2    PiEQuarticMinimum.primitive_minimum and of_polynomial
+             PiEQuarticBernsteinMinimum.minimum
+Theorem 3    PiEFixedDegreeKernel.fixed_degree_gap and bounded_grid
+             The vector length in this module is the degree bound plus one.
+Section 4    PiEPositiveKernelForty.primitive_integral and primitive_bounds
+Lemma 4      PiEKernelWeightScale.weight_scale
+Theorem 5    PiEKernelMassScale.scaled_mass and PiEKernelCostCriterion.comparison
+             Combine the two inequalities and multiply by the denominator.
+Section 6    PiEKernelDenominatorReduction.denominator_bounds
+             PiEKernelDenominatorReduction.first_ten_attain_upper
+             PiEKernelCostSamples.sample_one, sample_two and first_ten
+
+The coordinate order for a formal output is e, pi, 2 log 2, constant.
+The equality of formal coordinates is stronger than numerical agreement.
+The grid converse and subsequence conclusions in the manuscript are
+paper deductions. The archive contains no proof of Schanuel's conjecture.
+The prior work and contributions are described in the manuscript.
