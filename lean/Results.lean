@@ -5,6 +5,8 @@ import PiEFixedDegreeKernel
 import PiEKernelMassScale
 import PiEKernelDenominatorReduction
 import PiEPositiveKernelForty
+import PiEBernsteinLift
+import PiEFourTermForty
 
 #print axioms PiEPositiveKernelClassification.matching_iff
 #print axioms PiEPositiveKernelClassification.polynomial_integral
@@ -19,3 +21,5 @@ import PiEPositiveKernelForty
 #print axioms PiEKernelDenominatorReduction.first_ten_attain_upper
 #print axioms PiEKernelCostCriterion.first_ten_large
 #print axioms PiEPositiveKernelForty.primitive_bounds
+#print axioms PiEBernsteinLift.fast_matching
+#print axioms PiEFourTermForty.four_terms

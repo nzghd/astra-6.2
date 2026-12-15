@@ -21,6 +21,17 @@ For degree at most four, the sharp minima depend on how positivity is imposed.
 
 For an explicit family, the paper bounds the reduced integral on both sides in terms of a rational denominator. Its asymptotic growth remains unresolved. These results do not establish the irrationality or transcendence of $e+\pi$.
 
+### [Supplement · Sharp degree costs](preprints/positive-polynomial-integrals/SharpDegreeCosts.md)
+
+The supplement studies the integral per unit of the matched coefficient, before clearing denominators. The original PDF describes the first family. The supplement introduces a different family whose reduced denominators may differ.
+
+| Result | Verification |
+| --- | --- |
+| Two Bernstein monomials give a matched integral at most $7/1024^m$ in degree $8m+3$ for every $m\ge 1$. | [Lean proof](lean/PiEBernsteinLift.lean) |
+| The pair $(-10416040,61036687)$ admits a four-term degree-40 representation. | [Lean proof](lean/PiEFourTermForty.lean) |
+| For this pair, the least Bernstein degree is 40 and the minimum support at that degree is four. | [Exact integer checks](checks/CheckDegree.mjs) for both lower bounds |
+| Sharp asymptotic costs for Bernstein and pointwise positivity, and their inverse degree formulas. | Paper arguments in §§2–4, pending independent review |
+
 ### Reproduce the checks
 
 With Git and elan installed, run these commands from the repository root. Lean and Mathlib are pinned to v4.29.1.
@@ -32,6 +43,8 @@ lake exe cache get
 lake build
 lake env lean Results.lean
 ```
+
+Run `node checks/CheckDegree.mjs` from the repository root for the finite certificates. The script uses Node.js BigInt arithmetic and has no package dependencies.
 
 The [verification notes](lean/REPRODUCE.txt) map the paper to the Lean declarations and describe the local checks. A clean independent rebuild is pending. To rebuild the PDF, run `tectonic paper.tex` in [the preprint directory](preprints/positive-polynomial-integrals).
 

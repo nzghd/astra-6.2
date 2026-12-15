@@ -9,13 +9,21 @@ Use the Lean toolchain manager elan and Git. In the lean directory run
   lake env lean Results.lean
 
 Mathlib and Lean are pinned to v4.29.1. The initial build needs network
-access and disk space for Mathlib. There are 23 project source modules plus
+access and disk space for Mathlib. There are 25 project source modules plus
 Results.lean. No project-specific compiled files are required in the archive.
 The local review check imported the original project's compiled modules
-using Lean 4.29.1. All 23 sources were compared byte for byte with the
+using Lean 4.29.1. The original 23 sources were compared byte for byte with the
 project files. A fresh download and rebuild in a clean environment is pending.
-The 13 reports in Results.lean listed only propext, Classical.choice and
-Quot.sound. The degree-40 and ten-index checks can take extra time.
+The original 13 reports listed only propext, Classical.choice and Quot.sound.
+The two supplement modules include their own axiom reports. Results.lean
+also lists their main conclusions. The degree-40 checks can take extra time.
+
+Supplement
+----------
+Section 1    PiEBernsteinLift.lift, lift_bound and fast_matching
+Section 5    PiEFourTermForty.four_terms
+Run node checks/CheckDegree.mjs from the repository root to check the
+degree and support lower bounds separately. Sections 2–4 are paper proofs.
 
 Guide to the statements
 -----------------------
